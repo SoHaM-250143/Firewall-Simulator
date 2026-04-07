@@ -1,0 +1,20 @@
+[
+    {
+        "ip": "192.168.1.10",
+        "port": 80,
+        "protocol": "TCP",
+        "action": "allow"
+    },
+    {
+        "ip": "10.0.0.5",
+        "port": 443,
+        "protocol": "TCP",
+        "action": "allow"
+    },
+    {
+        "ip": "192.168.1.20",
+        "port": 22,
+        "protocol": "TCP",
+        "action": "deny"
+    }
+]

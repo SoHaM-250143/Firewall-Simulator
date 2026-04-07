@@ -1,0 +1,56 @@
+/* Default light mode */
+body {
+  background-color: #f4f6f9;
+  color: #212529;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+/* Result styling */
+#result.allow {
+  color: green;
+}
+
+#result.deny {
+  color: red;
+}
+
+/* Dark mode styles */
+body.dark-mode {
+  background-color: #121212;
+  color: #f8f9fa;
+}
+
+body.dark-mode .card {
+  background-color: #1f1f1f;
+  color: #f8f9fa;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background-color: #2a2a2a;
+  color: #f8f9fa;
+  border: 1px solid #444;
+}
+
+body.dark-mode .form-control::placeholder {
+  color: #bbb;
+}
+
+body.dark-mode .btn {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #888;
+}
